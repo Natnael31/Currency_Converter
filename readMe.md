@@ -1,4 +1,4 @@
-# JavaScript Currency Converter
+# Currency Converter
 
 ## Overview
 
@@ -10,12 +10,13 @@ A browser-based currency converter built using JavaScript. Users can enter an am
 - HTML & CSS
 - Axios (third-party library)
 
-## Concepts Demonstrated
+## Concepts Applied
 
 - ES6 array functions (map, find)
 - Recursion for input validation
 - DOM manipulation
 - API integration
+- Dynamic HTML update
 
 ## Video Demo
 
