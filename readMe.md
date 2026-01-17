@@ -20,7 +20,7 @@ A browser-based currency converter built using JavaScript. Users can enter an am
 
 ## Video Demo
 
-[Software Demo Video](https://youtu.be/vYu1COoiTAw)
+[Software Demo Video](https://youtu.be/y5rCmU06PQQ)
 
 ## Author
 
